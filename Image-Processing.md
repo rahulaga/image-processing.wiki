@@ -3,6 +3,9 @@ Please suggest updates!
 
 ### Object Detection
 Find bounding boxes around objects
+* Single Shot Detectors (SSD)
+* You Only Look Once (YOLO)
+* Faster R-CNN
 
 ### Object Classification/Recognition
 The objects detected are classified into categories like cats, persons etc
