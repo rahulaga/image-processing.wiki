@@ -10,8 +10,8 @@ The objects detected are classified into categories like cats, persons etc
 * LBP (Local Binary Pattern) Cascade - faster than Haar but less accurate
 * Nearest neighbor, also k-Nearest Neighbor (kNN) - store all training images and for test compare with this so expensive to test
 * Linear Classifier
-** SVM
-** Softmax
+* * SVM
+* * Softmax
 
 ### Image Segmentation
 Classifying pixels
