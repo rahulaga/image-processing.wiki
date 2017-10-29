@@ -1,1 +1,2 @@
-Welcome to the image-processing wiki!
+Learning something new with Python and OpenCV.
+
