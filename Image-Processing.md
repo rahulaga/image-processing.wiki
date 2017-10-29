@@ -1,4 +1,5 @@
 ## Taxonomy of methods and various algorithms
+Please suggest updates!
 
 ### Object Detection
 Find bounding boxes around objects
@@ -6,7 +7,9 @@ Find bounding boxes around objects
 ### Object Classification/Recognition
 The objects detected are classified into categories like cats, persons etc
 1. Using Neural Network
+* Haar Cascade
 2. Statistical
+* Nearest neighbor, also k-Nearest Neighbor (kNN)
 
 ### Image Segmentation
 Classifying pixels
