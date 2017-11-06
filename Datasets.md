@@ -2,3 +2,5 @@
 * Handwritten Numbers 0-9 [MNIST](http://yann.lecun.com/exdb/mnist/)
 * 60k images with 10 labels [CIFAR-10](http://www.cs.toronto.edu/~kriz/cifar.html)
 * Various sets from [Caltech](http://www.vision.caltech.edu/html-files/archive.html)
+* [VOC](http://host.robots.ox.ac.uk/pascal/VOC/)
+* [COCO](http://cocodataset.org/)
