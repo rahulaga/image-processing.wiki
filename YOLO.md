@@ -13,7 +13,17 @@ bowl: 64%
 dog: 80%
 cat: 65%
 ```
-![Yolo output](../yolo/output/yolo-1.png)
+![Yolo output](https://github.com/rahulaga/image-processing/blob/master/yolo/output/yolo-1.png)
+```
+person: 71%
+sofa: 27%
+```
+![Yolo output](https://github.com/rahulaga/image-processing/blob/master/yolo/output/yolo-2.png)
+```
+dog: 43%
+cat: 65%
+```
+![Yolo output](https://github.com/rahulaga/image-processing/blob/master/yolo/output/yolo-3.png)
 
 
 
