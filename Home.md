@@ -1,6 +1,8 @@
 Learning something new with Python and OpenCV. First step is to get Python and OpenCV.
 I have a Nvidia GPU and had to install CUDA Toolkit 8.0 (failed with 9.0).
 
+![GPU](https://github.com/rahulaga/image-processing/blob/master/wiki-content/board-gpu.jpg)
+
 **CUDA and cuDNN**
 Follow [Nvidia guides](http://docs.nvidia.com/deeplearning/sdk/cudnn-install/index.html). Verify driver version:
 
