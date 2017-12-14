@@ -1,9 +1,11 @@
 
 ## Setup
 
-`$ sudo apt-get install build-essential cmake`
-`$ sudo apt-get install libgtk-3-dev`
-`$ sudo apt-get install libboost-all-dev`
+```
+$ sudo apt-get install build-essential cmake
+$ sudo apt-get install libgtk-3-dev
+$ sudo apt-get install libboost-all-dev
+```
 
 In your Python virtual env:
 
