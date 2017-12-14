@@ -8,10 +8,11 @@ $ sudo apt-get install libboost-all-dev
 ```
 
 In your Python virtual env:
-
-`$ pip install numpy`
-`$ pip install scipy`
-`$ pip install scikit-image`
+```
+$ pip install numpy
+$ pip install scipy
+$ pip install scikit-image
+```
 
 Building dlib from source:
 
@@ -21,8 +22,8 @@ Building dlib from source:
 `set(USE_SSE2_INSTRUCTIONS ON CACHE BOOL "Use SSE2 instructions") `
 
 * Add [locale](https://stackoverflow.com/questions/23941875/setting-utf-8-locale-for-python-in-ubuntu-12-04) correctly (add to your .bashrc)
-
-`export LC_ALL="en_US.UTF-8"`
-`export LC_CTYPE="en_US.UTF-8"`
-
+```
+export LC_ALL="en_US.UTF-8"
+export LC_CTYPE="en_US.UTF-8"
+```
  
