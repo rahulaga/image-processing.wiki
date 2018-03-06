@@ -2,6 +2,9 @@
 
 First step is to get Python and OpenCV. I have a Nvidia GPU and had to install CUDA Toolkit 8.0 (failed with 9.0).
 
+**Ubuntu 16.04 TLS**
+Using `nomodeset` during install from live cd. When loading from disc press any key -> F6 -> F6 select nomodeset.
+
 **CUDA and cuDNN**
 Follow [Nvidia guides](http://docs.nvidia.com/deeplearning/sdk/cudnn-install/index.html). Verify driver version:
 
