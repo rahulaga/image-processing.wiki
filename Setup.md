@@ -101,7 +101,9 @@ Result of classification: 1 3 5
 
 Test passed!
 ```
-
+**Docker**
+Install [Docker CE](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
+Install [Nvidia-Docker](https://github.com/NVIDIA/nvidia-docker)
 
 **Compile OpenCV and Python** - follow the [excellent guide from Adrian](https://www.pyimagesearch.com/2016/10/24/ubuntu-16-04-how-to-install-opencv/). I used OpenCV 3.3.0 and Python 3.
  
