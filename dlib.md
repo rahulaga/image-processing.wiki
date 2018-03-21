@@ -7,7 +7,7 @@ $ sudo apt-get install libgtk-3-dev
 $ sudo apt-get install libboost-all-dev
 ```
 
-In your Python virtual env:
+**In your Python virtual env:**
 ```
 $ pip install numpy
 $ pip install scipy
@@ -20,6 +20,12 @@ Building dlib from source:
 * Modify tools/python/CMakeLists.txt
 
 `set(USE_SSE2_INSTRUCTIONS ON CACHE BOOL "Use SSE2 instructions") `
+Already modified in: https://github.com/rahulaga/dlib
+
+
+```
+python setup.py install
+```
 
 * Add [locale](https://stackoverflow.com/questions/23941875/setting-utf-8-locale-for-python-in-ubuntu-12-04) correctly (add to your .bashrc)
 ```
